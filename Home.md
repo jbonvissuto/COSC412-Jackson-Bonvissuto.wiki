@@ -1,7 +1,9 @@
 ### COSC412 - Individual Project Wiki 
 This is a Wiki to organize the Individual Project, as well as document the process of building the website.
 
-## Project Overview 
+## Project Design 
+* [Topic Proposal ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Topic-Proposal)
+* [Requirements ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Requirements)
 
 
 ## Documentation 
