@@ -4,6 +4,6 @@
 
 # WBS 
 
-SAMPLE TEXT HERE
+[Work Breakdown Sheet](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/blob/main/SPMP/WBS.png)
 
 ### Next Page: [Gnatt Schedule](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Gnatt-Schedule)
