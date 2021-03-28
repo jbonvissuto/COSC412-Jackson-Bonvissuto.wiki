@@ -2,5 +2,5 @@
 # Design Documentation
 ## Use Cases 
 * [Overall Use Case](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/blob/main/Use_Cases/Overall_Use_Case.png)
-* [User ] (https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/User)
+* [User ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/User)
 
