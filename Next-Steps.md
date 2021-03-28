@@ -1,6 +1,5 @@
 [Home](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Home)
 ### Next Steps 
-1. Write new topic proposal 
 1. Write Project Overview 
 1. Update HLA
 1. Write SDLC
