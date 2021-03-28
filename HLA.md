@@ -4,7 +4,7 @@
 # HLA
 [HLA ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/blob/main/SPMP/HLA.png)
 
-SAMPLE STUFF HERE
+
 
 
 ### Next Page: [SDLC](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/SDLC)
