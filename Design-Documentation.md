@@ -5,11 +5,11 @@
 * [User ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/User)
 
 ## SPMP
-* Project Overview 
-* HLA
-* SDLC (software development life cycle)
-* Tool Selection
-* WBS 
-* Gnatt Schedule 
+* [Project Overview ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Project-Overview) 
+* [HLA](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/HLA)
+* [SDLC](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/SDLC)
+* [Tools](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Tools)
+* [WBS](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/WBS)
+* [Gnatt Schedule ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Gnatt-Schedule)
 
 
