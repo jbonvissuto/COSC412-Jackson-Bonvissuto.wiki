@@ -5,6 +5,7 @@
 * [User ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/User)
 
 ## SPMP
+* [Title Page](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Title-Page)
 * [Project Overview ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Project-Overview) 
 * [HLA](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/HLA)
 * [SDLC](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/SDLC)
