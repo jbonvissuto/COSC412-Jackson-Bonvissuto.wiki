@@ -1,3 +1,4 @@
+[Design Documentation](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Design-Documentation)
 # User 
-*
+* [Use Cases](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Use-Cases---User)
 * [Sequence Diagrams ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Sequence-Diagrams)
