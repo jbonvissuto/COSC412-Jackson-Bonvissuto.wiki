@@ -8,8 +8,8 @@
 * Project Overview 
 * HLA
 * SDLC (software development life cycle)
-* WBS
-* Tool Selection 
+* Tool Selection
+* WBS 
 * Gnatt Schedule 
 
 
