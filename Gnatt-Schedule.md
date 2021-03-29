@@ -4,4 +4,4 @@
 
 # Gnatt Schedule 
 
-SAMPLETEXT HERE
+[Gnatt Schedule ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/blob/main/SPMP/Gnatt%20Schedule.png)
