@@ -1,5 +1,5 @@
-[User](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/User/)
-# Use Cases 
+[Account User](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Account-User)
+# Account User Use Cases 
 
 ## Uses Stats Tool
 1. Opens site
