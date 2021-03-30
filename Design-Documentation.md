@@ -2,7 +2,9 @@
 # Design Documentation
 ## Use Cases 
 * [Overall Use Case](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/blob/main/Use_Cases/OverAlll_Use_Case.png)
-* [User ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/User)
+* [Account User](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Account-User)
+* [Guest User](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Guest-User)
+* [Admin ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Admin)
 
 ## SPMP
 * [Title Page](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Title-Page)
