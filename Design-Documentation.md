@@ -1,7 +1,7 @@
 [Home](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki)
 # Design Documentation
 ## Use Cases 
-* [Overall Use Case](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/blob/main/Use_Cases/OverAlll_Use_Case.png)
+* [Overall Use Case](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/blob/main/Use_Cases/Overalll_Use_Case.png)
 * [Account User](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Account-User)
 * [Guest User](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Guest-User)
 * [Admin ](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Admin)
