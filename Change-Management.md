@@ -13,7 +13,11 @@ I will then update the SPMP title page to note the revision.
 
  
 ## Changes post the project
+Once the project is completed I will handle change through github issues.
 
+When a user creates a change request I will link it to the issue and begin work on it.
+
+I will also keep documentation of changes. 
 
 
 ### Next Page:[Tools](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Tools)
