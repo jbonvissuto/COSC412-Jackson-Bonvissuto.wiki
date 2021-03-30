@@ -10,6 +10,12 @@
 1. User clicks on the "Display User who comments the most" option
 1. The page display a drop down below the button that displays and ordered list of the top 5 commentators. 
 
+## Create Account
+1. Click My account Page
+1. Click Create Account Button
+1. Enter information 
+1. Login to account 
+
 ## View welcome page
 1. Navigates to website
 1. Clicks Stats Tool Page
