@@ -3,7 +3,7 @@
 ### Last Page: [SDLC](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/SDLC) 
 # Change Management 
 
-##Changes during the project
+## Changes during the project
 I will edit the [Gnatt Schedule](https://github.com/jbonvissuto/COSC412-Jackson-Bonvissuto/wiki/Gnatt-Schedule) making sure that my changes can be implemented while keeping the project on schedule.
 
 I will then update any design docs as needed.
@@ -11,7 +11,7 @@ I will then update any design docs as needed.
 I will then update the SPMP title page to note the revision.
 
  
-##Changes post the project
+## Changes post the project
 
 
 
