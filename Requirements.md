@@ -12,5 +12,4 @@
 
 ### Secure site 
 * HTTPS
-* User will clearly give consent to their Instagram data 
 
